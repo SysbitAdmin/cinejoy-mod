@@ -1,0 +1,15 @@
+{
+  "name": "cinejoy-mod",
+  "version": "1.0.0",
+  "appName": "Cinejoy",
+  "description": "Cinejoy preko TizenBrewa",
+  "packageType": "mods",
+  "websiteURL": "https://cinejoy.pk/",
+  "main": "main.js",
+  "keys": [
+    "MediaPlayPause", "MediaPlay", "MediaPause",
+    "MediaStop", "MediaFastForward", "MediaRewind"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/tvojuser/cinejoy-mod.git" },
+  "license": "MIT"
+}
